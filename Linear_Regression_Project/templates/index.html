@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Advertisement Sales Prediction</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>📈 Advertisement Sales Prediction</h1>
+
+<p>Enter advertisement spending details</p>
+
+<form action="/predict" method="POST">
+
+<input type="number" step="any" name="tv" placeholder="TV Advertisement Budget" required>
+
+<input type="number" step="any" name="radio" placeholder="Radio Advertisement Budget" required>
+
+<input type="number" step="any" name="newspaper" placeholder="Newspaper Advertisement Budget" required>
+
+<button type="submit">
+
+Predict Sales
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

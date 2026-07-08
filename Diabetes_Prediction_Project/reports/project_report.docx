@@ -1,0 +1,213 @@
+# Diabetes Prediction Using Machine Learning – Project Report
+
+## Project Title
+
+Diabetes Prediction Using Machine Learning and Flask Web Application
+
+---
+
+## 1. Objective
+
+The objective of this project was to predict whether a patient is diabetic or non-diabetic using machine learning algorithms based on medical measurements.
+
+Additionally, a Flask-based web application was developed to provide browser-based prediction.
+
+---
+
+## 2. Dataset Information
+
+Dataset Used:
+
+Pima Indians Diabetes Dataset
+
+Input Features:
+
+* Pregnancies
+* Glucose
+* BloodPressure
+* SkinThickness
+* Insulin
+* BMI
+* DiabetesPedigreeFunction
+* Age
+
+Target Variable:
+
+Outcome
+
+* 0 → Non-Diabetic
+* 1 → Diabetic
+
+---
+
+## 3. Data Preprocessing
+
+Performed preprocessing operations:
+
+* Checked missing values
+* Verified duplicate records
+* Replaced invalid zero values
+* Filled missing values using Median
+* Applied StandardScaler
+
+Result:
+
+Dataset prepared for model training.
+
+---
+
+## 4. Exploratory Data Analysis (EDA)
+
+Generated Analysis:
+
+* Outcome Distribution
+* Histograms
+* Correlation Analysis
+
+Top Correlated Features:
+
+1. Glucose → 0.493
+2. BMI → 0.312
+3. Age → 0.238
+
+Observation:
+
+Glucose showed the strongest relationship with diabetes prediction.
+
+---
+
+## 5. Model Training
+
+Models Implemented:
+
+* Logistic Regression
+* Decision Tree
+* Random Forest
+
+Training Split:
+
+80%
+
+Testing Split:
+
+20%
+
+---
+
+## 6. Model Evaluation
+
+Logistic Regression:
+
+Accuracy → 75%
+
+Decision Tree:
+
+Accuracy → 71%
+
+Random Forest:
+
+Accuracy → 74%
+
+Selected Final Model:
+
+Logistic Regression
+
+Confusion Matrix:
+
+[[82 17]
+[21 34]]
+
+Performance Metrics:
+
+* Accuracy → 75%
+* Precision → 67%
+* Recall → 62%
+* F1 Score → 64%
+
+---
+
+## 7. Model Saving
+
+Saved Files:
+
+* diabetes_model.pkl
+* scaler.pkl
+
+Purpose:
+
+Reuse trained model for prediction.
+
+---
+
+## 8. Web Application Development
+
+Developed Components:
+
+* app.py
+* HTML Interface
+* CSS Styling
+* Browser Prediction
+
+User Inputs:
+
+* Pregnancies
+* Glucose
+* Blood Pressure
+* Skin Thickness
+* Insulin
+* BMI
+* Diabetes Pedigree Function
+* Age
+
+Output:
+
+Prediction:
+
+* Diabetic
+* Non-Diabetic
+
+---
+
+## 9. Generated Outputs
+
+Models:
+
+* diabetes_model.pkl
+* scaler.pkl
+
+Reports:
+
+* project_report.md
+
+Screenshots:
+
+* home_page.png
+* input_page.png
+* prediction_result.png
+
+---
+
+## 10. Conclusion
+
+Successfully implemented diabetes prediction using machine learning.
+
+Completed:
+
+* Data preprocessing
+* Exploratory Data Analysis
+* Model training
+* Model evaluation
+* Model deployment
+
+Final Outcome:
+
+Logistic Regression achieved the best performance and was deployed through a browser-based web application.
+
+---
+
+## 11. Future Improvements
+
+* Increase dataset size
+* Hyperparameter tuning
+* Improve recall score
+* Cloud deployment

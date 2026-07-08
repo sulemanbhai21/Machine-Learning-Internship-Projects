@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Titanic Predictor</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',
+filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🚢 Titanic Survival</h1>
+
+<form action="/predict"
+method="POST">
+
+<select name="pclass">
+
+<option value="1">First Class</option>
+
+<option value="2">Second Class</option>
+
+<option value="3">Third Class</option>
+
+</select>
+
+<select name="sex">
+
+<option value="0">Male</option>
+
+<option value="1">Female</option>
+
+</select>
+
+<input
+type="number"
+step="any"
+name="age"
+placeholder="Age"
+required>
+
+<input
+type="number"
+step="any"
+name="fare"
+placeholder="Fare"
+required>
+
+<select name="embarked">
+
+<option value="0">C</option>
+
+<option value="1">Q</option>
+
+<option value="2">S</option>
+
+</select>
+
+<select name="title">
+
+<option value="0">Mr</option>
+
+<option value="1">Mrs</option>
+
+<option value="2">Miss</option>
+
+<option value="3">Master</option>
+
+</select>
+
+<button>
+
+Predict
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
